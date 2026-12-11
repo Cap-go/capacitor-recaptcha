@@ -198,8 +198,6 @@ npm install
 npm run start
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -208,6 +206,8 @@ npm run start
 - [`@capgo/capacitor-app-attest`](https://github.com/Cap-go/capacitor-app-attest) ([docs](https://capgo.app/docs/plugins/app-attest/)) — Google reCAPTCHA & reCAPTCHA Enterprise anti-bot tokens. Adds user/bot risk scoring alongside hardware attestation.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
